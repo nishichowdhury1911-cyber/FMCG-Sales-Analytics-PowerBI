@@ -1,0 +1,16 @@
+{
+  "name": "FMCG Elegant Lavender",
+  "dataColors": [
+    "#6B4C7A",
+    "#C77D9B",
+    "#5A9279",
+    "#D49A55",
+    "#C65D6B",
+    "#8E78A8",
+    "#B7A2C5",
+    "#6F8F86"
+  ],
+  "background": "#FAF8FC",
+  "foreground": "#29242D",
+  "tableAccent": "#6B4C7A"
+}
